@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+body {
+  background-color: #fce7f3; /* Нежно-розовый цвет */
+  margin: 0;
+  padding: 0;
+}
